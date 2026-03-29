@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Kontak</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Poppins;
+background:linear-gradient(#081b33,#0f2a4d);
+color:white;
+text-align:center;
+}
+
+header{
+background:black;
+padding:15px;
+}
+nav a{color:white;margin:10px;text-decoration:none;}
+
+.container{
+margin-top:80px;
+}
+
+.card{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+margin:20px auto;
+padding:15px;
+width:260px;
+border-radius:15px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+.card img{
+width:30px;
+}
+
+.card:hover{
+transform:scale(1.1);
+}
+
+/* WARNA */
+.wa{background:#25D366;}
+.ig{background:#E1306C;}
+.tw{background:#1DA1F2;}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="index.html">Home</a>
+<a href="tentang.html">Tentang</a>
+<a href="kegiatan.html">Kegiatan</a>
+<a href="galeri.html">Galeri</a>
+<a href="kontak.html">Kontak</a>
+</nav>
+</header>
+
+<div class="container">
+
+<h1 data-aos="fade-up">Hubungi Saya</h1>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/628123456789" class="card wa" data-aos="zoom-in">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+WhatsApp
+</a>
+
+<!-- INSTAGRAM -->
+<a href="https://instagram.com/" class="card ig" data-aos="zoom-in">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733558.png">
+Instagram
+</a>
+
+<!-- TWITTER -->
+<a href="https://twitter.com/" class="card tw" data-aos="zoom-in">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733579.png">
+Twitter
+</a>
+
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+</body>
+</html>
